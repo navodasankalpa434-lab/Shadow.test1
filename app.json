@@ -1,0 +1,17 @@
+{
+  "name": "shadowx-free-key-giveaway",
+  "description": "SHADOWXCHEATZZ free key giveaway",
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "addons": [
+    "heroku-postgresql"
+  ],
+  "env": {
+    "SESSION_SECRET": {
+      "generator": "secret"
+    }
+  }
+}
